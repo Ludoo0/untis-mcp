@@ -39,14 +39,14 @@
     "probe": "bun run scripts/dev/probe.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@types/bun": "latest",
     "typescript": "^7.0.2"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "mammoth": "^1.13.0",
-    "unpdf": "^2.2.1",
+    "unpdf": "^2.2.3",
     "zod": "^4.6.7"
   }
 }
