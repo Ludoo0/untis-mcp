@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved** to the monorepo [Ludoo0/schul-mcp](https://github.com/Ludoo0/schul-mcp) (`packages/untis-mcp`), including its full history. This repository is archived. Docker images stay at `ghcr.io/ludoo0/untis-mcp`.
+
 # untis-mcp
 
 [![CI](https://github.com/Ludoo0/untis-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Ludoo0/untis-mcp/actions/workflows/ci.yml)
